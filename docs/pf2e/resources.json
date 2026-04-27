@@ -1,0 +1,58 @@
+{
+  "resources": [
+    {
+      "id": "lost_coast_local__7dfs0_",
+      "name": "Lost Coast Local",
+      "path": "resources/background_lost_coast_local_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "scarnetti_connected__7dfs0_",
+      "name": "Scarnetti-connected",
+      "path": "resources/background_scarnetti_connected_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "runelord_scholar__7dfs0_",
+      "name": "Runelord Scholar",
+      "path": "resources/background_runelord_scholar_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "cathedral_child__7dfs0_",
+      "name": "Cathedral Child",
+      "path": "resources/background_cathedral_child_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "curious_apprentice__7dfs0_",
+      "name": "Curious Apprentice",
+      "path": "resources/background_curious_apprentice_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "eager_scofflaw__7dfs0_",
+      "name": "Eager Scofflaw",
+      "path": "resources/background_eager_scofflaw_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "militia_member__7dfs0_",
+      "name": "Militia Member",
+      "path": "resources/background_militia_member_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "newcomer__7dfs0_",
+      "name": "Newcomer",
+      "path": "resources/background_newcomer_7dfs0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "7dfs0",
+      "name": "source_7dfs0",
+      "path": "resources/source_source_7dfs0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-7dfs0",
+    "title": "PF2e Source: Seven Dooms for Sandpoint Player's Guide",
+    "description": "PF2e content pack for source Seven Dooms for Sandpoint Player's Guide.",
+    "sources": [
+      "7dfs0"
+    ]
+  },
+  "counts": {
+    "resource_instances": 8,
+    "source_instances": 1
+  }
+}
